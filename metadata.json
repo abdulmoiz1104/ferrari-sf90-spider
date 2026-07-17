@@ -1,0 +1,6 @@
+{
+  "name": "Ferrari SF90 Spider",
+  "description": "Premium interactive digital experience and storytelling showcase for the Ferrari SF90 Spider.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
